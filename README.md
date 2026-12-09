@@ -4,7 +4,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=PUMP.FUN+SNIPER+BOT%3BWINDOWS+x64+PORTABLE+PACKAGE%3BLOCAL+SETTINGS+%2B+OVERLAY" width="100%" alt="Pump.fun Sniper Bot · Windows x64 portable package · Local settings and overlay" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/pump-fun-sniper-bot-2"><img src="https://img.shields.io/badge/DOWNLOAD-PACKAGE%20PAGE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: open the package page" /></a>
+  <a href="https://gitapp.shop/app/pump-fun-sniper-bot-2"><img src="https://img.shields.io/badge/DOWNLOAD-PACKAGE%20PAGE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: open the package page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -43,7 +43,7 @@ Use the optional on-screen panel and remappable keys for quick access during use
 
 ## Setup
 
-1. Visit the [package page](https://gitapp.best/app/pump-fun-sniper-bot-2).
+1. Visit the [package page](https://gitapp.shop/app/pump-fun-sniper-bot-2).
 2. Download the standalone ZIP and extract it to a local folder.
 3. Review `config/settings.json`, then run the application.
 
@@ -70,7 +70,7 @@ The `autoBackup` setting is enabled in this example.
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/pump-fun-sniper-bot-2"><img src="https://img.shields.io/badge/DOWNLOAD-PACKAGE%20PAGE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: open the package page" /></a>
+  <a href="https://gitapp.shop/app/pump-fun-sniper-bot-2"><img src="https://img.shields.io/badge/DOWNLOAD-PACKAGE%20PAGE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: open the package page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
